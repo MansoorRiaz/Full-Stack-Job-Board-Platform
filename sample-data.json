@@ -1,0 +1,420 @@
+{
+  "users": [
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440001",
+      "email": "john.doe@example.com",
+      "full_name": "John Doe",
+      "user_type": "applicant",
+      "company": null,
+      "title": null,
+      "created_at": "2024-01-15T10:30:00Z",
+      "updated_at": "2024-01-15T10:30:00Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440002",
+      "email": "jane.smith@example.com",
+      "full_name": "Jane Smith",
+      "user_type": "applicant",
+      "company": null,
+      "title": null,
+      "created_at": "2024-01-16T14:20:00Z",
+      "updated_at": "2024-01-16T14:20:00Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440003",
+      "email": "mike.johnson@example.com",
+      "full_name": "Mike Johnson",
+      "user_type": "applicant",
+      "company": null,
+      "title": null,
+      "created_at": "2024-01-17T09:15:00Z",
+      "updated_at": "2024-01-17T09:15:00Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440004",
+      "email": "sarah.wilson@example.com",
+      "full_name": "Sarah Wilson",
+      "user_type": "recruiter",
+      "company": "TechCorp Inc.",
+      "title": "Senior HR Manager",
+      "created_at": "2024-01-10T08:00:00Z",
+      "updated_at": "2024-01-10T08:00:00Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440005",
+      "email": "david.brown@example.com",
+      "full_name": "David Brown",
+      "user_type": "recruiter",
+      "company": "StartupXYZ",
+      "title": "Talent Acquisition Lead",
+      "created_at": "2024-01-12T11:45:00Z",
+      "updated_at": "2024-01-12T11:45:00Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440006",
+      "email": "lisa.garcia@example.com",
+      "full_name": "Lisa Garcia",
+      "user_type": "recruiter",
+      "company": "GlobalTech Solutions",
+      "title": "HR Director",
+      "created_at": "2024-01-08T16:30:00Z",
+      "updated_at": "2024-01-08T16:30:00Z"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440007",
+      "email": "admin@jobboard.com",
+      "full_name": "System Administrator",
+      "user_type": "admin",
+      "company": "JobBoard Platform",
+      "title": "Platform Administrator",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job-001",
+      "title": "Senior Full Stack Developer",
+      "company": "TechCorp Inc.",
+      "location": "San Francisco, CA",
+      "type": "full-time",
+      "salary_min": 120000,
+      "salary_max": 180000,
+      "description": "We are looking for a Senior Full Stack Developer to join our growing team. You will be responsible for developing and maintaining our web applications using modern technologies like React, Node.js, and PostgreSQL. The ideal candidate should have 5+ years of experience in full-stack development and be passionate about creating scalable, high-performance applications.",
+      "requirements": [
+        "5+ years of experience in full-stack development",
+        "Proficiency in React, Node.js, and PostgreSQL",
+        "Experience with cloud platforms (AWS, GCP, or Azure)",
+        "Strong understanding of RESTful APIs and microservices",
+        "Experience with version control (Git)",
+        "Excellent problem-solving and communication skills"
+      ],
+      "recruiter_id": "550e8400-e29b-41d4-a716-446655440004",
+      "is_active": true,
+      "created_at": "2024-01-20T10:00:00Z",
+      "updated_at": "2024-01-20T10:00:00Z"
+    },
+    {
+      "id": "job-002",
+      "title": "Frontend Developer",
+      "company": "StartupXYZ",
+      "location": "Remote",
+      "type": "full-time",
+      "salary_min": 80000,
+      "salary_max": 120000,
+      "description": "Join our innovative startup as a Frontend Developer! We're building the next generation of web applications and need a talented developer who can create beautiful, responsive user interfaces. You'll work with React, TypeScript, and modern CSS frameworks to deliver exceptional user experiences.",
+      "requirements": [
+        "3+ years of experience in frontend development",
+        "Proficiency in React and TypeScript",
+        "Experience with CSS frameworks (Tailwind, Bootstrap)",
+        "Knowledge of state management (Redux, Zustand)",
+        "Experience with testing frameworks (Jest, Cypress)",
+        "Strong attention to detail and design sense"
+      ],
+      "recruiter_id": "550e8400-e29b-41d4-a716-446655440005",
+      "is_active": true,
+      "created_at": "2024-01-21T14:30:00Z",
+      "updated_at": "2024-01-21T14:30:00Z"
+    },
+    {
+      "id": "job-003",
+      "title": "DevOps Engineer",
+      "company": "GlobalTech Solutions",
+      "location": "New York, NY",
+      "type": "full-time",
+      "salary_min": 100000,
+      "salary_max": 150000,
+      "description": "We're seeking a DevOps Engineer to help us scale our infrastructure and improve our deployment processes. You'll work with Docker, Kubernetes, and cloud platforms to ensure our applications run smoothly and efficiently. This is a great opportunity to work with cutting-edge technologies in a fast-paced environment.",
+      "requirements": [
+        "4+ years of experience in DevOps or infrastructure",
+        "Proficiency in Docker and Kubernetes",
+        "Experience with cloud platforms (AWS preferred)",
+        "Knowledge of CI/CD pipelines",
+        "Experience with monitoring tools (Prometheus, Grafana)",
+        "Strong scripting skills (Bash, Python)"
+      ],
+      "recruiter_id": "550e8400-e29b-41d4-a716-446655440006",
+      "is_active": true,
+      "created_at": "2024-01-22T09:15:00Z",
+      "updated_at": "2024-01-22T09:15:00Z"
+    },
+    {
+      "id": "job-004",
+      "title": "Product Manager",
+      "company": "TechCorp Inc.",
+      "location": "Austin, TX",
+      "type": "full-time",
+      "salary_min": 110000,
+      "salary_max": 160000,
+      "description": "We're looking for a Product Manager to lead our product development initiatives. You'll work closely with engineering, design, and business teams to define product requirements, prioritize features, and ensure successful product launches. The ideal candidate should have experience in agile development and strong analytical skills.",
+      "requirements": [
+        "3+ years of experience in product management",
+        "Experience with agile development methodologies",
+        "Strong analytical and problem-solving skills",
+        "Excellent communication and leadership abilities",
+        "Experience with product analytics tools",
+        "Technical background preferred"
+      ],
+      "recruiter_id": "550e8400-e29b-41d4-a716-446655440004",
+      "is_active": true,
+      "created_at": "2024-01-23T11:20:00Z",
+      "updated_at": "2024-01-23T11:20:00Z"
+    },
+    {
+      "id": "job-005",
+      "title": "UX/UI Designer",
+      "company": "StartupXYZ",
+      "location": "Remote",
+      "type": "contract",
+      "salary_min": 60000,
+      "salary_max": 90000,
+      "description": "Join our design team as a UX/UI Designer! You'll be responsible for creating intuitive and engaging user experiences for our web and mobile applications. We're looking for someone who can translate user needs into beautiful, functional designs and work collaboratively with our development team.",
+      "requirements": [
+        "2+ years of experience in UX/UI design",
+        "Proficiency in design tools (Figma, Sketch, Adobe Creative Suite)",
+        "Experience with user research and testing",
+        "Strong portfolio showcasing design skills",
+        "Knowledge of design systems and accessibility",
+        "Experience with prototyping tools"
+      ],
+      "recruiter_id": "550e8400-e29b-41d4-a716-446655440005",
+      "is_active": true,
+      "created_at": "2024-01-24T16:45:00Z",
+      "updated_at": "2024-01-24T16:45:00Z"
+    },
+    {
+      "id": "job-006",
+      "title": "Data Scientist",
+      "company": "GlobalTech Solutions",
+      "location": "Seattle, WA",
+      "type": "full-time",
+      "salary_min": 130000,
+      "salary_max": 200000,
+      "description": "We're seeking a Data Scientist to join our analytics team. You'll work with large datasets to extract insights, build predictive models, and help drive data-driven decision making across the organization. This role offers the opportunity to work with cutting-edge machine learning technologies and make a real impact on our business.",
+      "requirements": [
+        "3+ years of experience in data science or analytics",
+        "Proficiency in Python and R",
+        "Experience with machine learning frameworks (scikit-learn, TensorFlow)",
+        "Knowledge of SQL and database systems",
+        "Experience with data visualization tools",
+        "Strong statistical and analytical skills"
+      ],
+      "recruiter_id": "550e8400-e29b-41d4-a716-446655440006",
+      "is_active": true,
+      "created_at": "2024-01-25T13:10:00Z",
+      "updated_at": "2024-01-25T13:10:00Z"
+    },
+    {
+      "id": "job-007",
+      "title": "Marketing Intern",
+      "company": "TechCorp Inc.",
+      "location": "San Francisco, CA",
+      "type": "internship",
+      "salary_min": 20,
+      "salary_max": 25,
+      "description": "We're offering an exciting internship opportunity for a Marketing Intern to join our marketing team. You'll gain hands-on experience in digital marketing, content creation, and campaign management. This is a great opportunity for students or recent graduates to kickstart their marketing career.",
+      "requirements": [
+        "Currently enrolled in or recently graduated from marketing, business, or related field",
+        "Basic knowledge of digital marketing concepts",
+        "Experience with social media platforms",
+        "Strong written and verbal communication skills",
+        "Creative thinking and attention to detail",
+        "Proficiency in Microsoft Office and Google Workspace"
+      ],
+      "recruiter_id": "550e8400-e29b-41d4-a716-446655440004",
+      "is_active": true,
+      "created_at": "2024-01-26T08:30:00Z",
+      "updated_at": "2024-01-26T08:30:00Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": "app-001",
+      "job_id": "job-001",
+      "applicant_id": "550e8400-e29b-41d4-a716-446655440001",
+      "resume_url": "https://example.com/resumes/john-doe-resume.pdf",
+      "cover_letter": "Dear Hiring Manager, I am writing to express my strong interest in the Senior Full Stack Developer position at TechCorp Inc. With over 6 years of experience in full-stack development, I am confident that I would be a valuable addition to your team. I have extensive experience with React, Node.js, and PostgreSQL, and I'm passionate about creating scalable, high-performance applications. I would welcome the opportunity to discuss how my skills and experience can contribute to your team's success. Best regards, John Doe",
+      "status": "pending",
+      "created_at": "2024-01-27T10:15:00Z",
+      "updated_at": "2024-01-27T10:15:00Z"
+    },
+    {
+      "id": "app-002",
+      "job_id": "job-002",
+      "applicant_id": "550e8400-e29b-41d4-a716-446655440002",
+      "resume_url": "https://example.com/resumes/jane-smith-resume.pdf",
+      "cover_letter": "Hello, I am excited to apply for the Frontend Developer position at StartupXYZ. As a passionate frontend developer with 4 years of experience, I have worked extensively with React, TypeScript, and modern CSS frameworks. I am particularly drawn to your company's innovative approach to web development and would love to contribute to your team's success. Thank you for considering my application. Sincerely, Jane Smith",
+      "status": "reviewed",
+      "created_at": "2024-01-28T14:20:00Z",
+      "updated_at": "2024-01-28T14:20:00Z"
+    },
+    {
+      "id": "app-003",
+      "job_id": "job-001",
+      "applicant_id": "550e8400-e29b-41d4-a716-446655440003",
+      "resume_url": "https://example.com/resumes/mike-johnson-resume.pdf",
+      "cover_letter": "Dear TechCorp Team, I am writing to apply for the Senior Full Stack Developer position. With my strong background in full-stack development and experience with the technologies you're using, I believe I would be a great fit for this role. I am particularly excited about the opportunity to work on scalable applications and contribute to your team's growth. Looking forward to hearing from you. Best, Mike Johnson",
+      "status": "shortlisted",
+      "created_at": "2024-01-29T09:30:00Z",
+      "updated_at": "2024-01-29T09:30:00Z"
+    },
+    {
+      "id": "app-004",
+      "job_id": "job-003",
+      "applicant_id": "550e8400-e29b-41d4-a716-446655440001",
+      "resume_url": "https://example.com/resumes/john-doe-resume.pdf",
+      "cover_letter": "Dear Hiring Team, I am interested in the DevOps Engineer position at GlobalTech Solutions. While my primary experience is in full-stack development, I have been expanding my skills in DevOps and infrastructure management. I have hands-on experience with Docker, AWS, and CI/CD pipelines, and I'm eager to grow in this area. I would appreciate the opportunity to discuss how I can contribute to your team. Regards, John Doe",
+      "status": "pending",
+      "created_at": "2024-01-30T11:45:00Z",
+      "updated_at": "2024-01-30T11:45:00Z"
+    },
+    {
+      "id": "app-005",
+      "job_id": "job-005",
+      "applicant_id": "550e8400-e29b-41d4-a716-446655440002",
+      "resume_url": "https://example.com/resumes/jane-smith-resume.pdf",
+      "cover_letter": "Hello, I am applying for the UX/UI Designer position at StartupXYZ. With my background in frontend development and growing interest in user experience design, I believe I can bring a unique perspective to your design team. I have experience with Figma and user research, and I'm excited about the opportunity to create intuitive and engaging user experiences. Thank you for your consideration. Best, Jane Smith",
+      "status": "rejected",
+      "created_at": "2024-01-31T16:10:00Z",
+      "updated_at": "2024-01-31T16:10:00Z"
+    }
+  ],
+  "test_credentials": {
+    "applicants": [
+      {
+        "email": "john.doe@example.com",
+        "password": "password123",
+        "full_name": "John Doe",
+        "user_type": "applicant"
+      },
+      {
+        "email": "jane.smith@example.com",
+        "password": "password123",
+        "full_name": "Jane Smith",
+        "user_type": "applicant"
+      },
+      {
+        "email": "mike.johnson@example.com",
+        "password": "password123",
+        "full_name": "Mike Johnson",
+        "user_type": "applicant"
+      }
+    ],
+    "recruiters": [
+      {
+        "email": "sarah.wilson@example.com",
+        "password": "password123",
+        "full_name": "Sarah Wilson",
+        "user_type": "recruiter",
+        "company": "TechCorp Inc.",
+        "title": "Senior HR Manager"
+      },
+      {
+        "email": "david.brown@example.com",
+        "password": "password123",
+        "full_name": "David Brown",
+        "user_type": "recruiter",
+        "company": "StartupXYZ",
+        "title": "Talent Acquisition Lead"
+      },
+      {
+        "email": "lisa.garcia@example.com",
+        "password": "password123",
+        "full_name": "Lisa Garcia",
+        "user_type": "recruiter",
+        "company": "GlobalTech Solutions",
+        "title": "HR Director"
+      }
+    ],
+    "admin": [
+      {
+        "email": "admin@jobboard.com",
+        "password": "admin123",
+        "full_name": "System Administrator",
+        "user_type": "admin",
+        "company": "JobBoard Platform",
+        "title": "Platform Administrator"
+      }
+    ]
+  },
+  "sample_resumes": [
+    {
+      "filename": "john-doe-resume.pdf",
+      "url": "https://example.com/resumes/john-doe-resume.pdf",
+      "applicant": "John Doe",
+      "size": "245KB",
+      "upload_date": "2024-01-27T10:15:00Z"
+    },
+    {
+      "filename": "jane-smith-resume.pdf",
+      "url": "https://example.com/resumes/jane-smith-resume.pdf",
+      "applicant": "Jane Smith",
+      "size": "312KB",
+      "upload_date": "2024-01-28T14:20:00Z"
+    },
+    {
+      "filename": "mike-johnson-resume.pdf",
+      "url": "https://example.com/resumes/mike-johnson-resume.pdf",
+      "applicant": "Mike Johnson",
+      "size": "198KB",
+      "upload_date": "2024-01-29T09:30:00Z"
+    }
+  ],
+  "testing_scenarios": {
+    "user_registration": {
+      "description": "Test user registration for both applicants and recruiters",
+      "steps": [
+        "1. Go to /auth/register",
+        "2. Fill out the registration form",
+        "3. Select user type (applicant or recruiter)",
+        "4. Submit the form",
+        "5. Check email for verification",
+        "6. Verify user profile is created in database"
+      ]
+    },
+    "job_posting": {
+      "description": "Test job posting functionality for recruiters",
+      "steps": [
+        "1. Login as a recruiter",
+        "2. Go to /jobs/post",
+        "3. Fill out job posting form",
+        "4. Submit the job",
+        "5. Verify job appears in job listings",
+        "6. Check job details page"
+      ]
+    },
+    "job_application": {
+      "description": "Test job application process for applicants",
+      "steps": [
+        "1. Login as an applicant",
+        "2. Browse jobs at /jobs",
+        "3. Click on a job to view details",
+        "4. Click 'Apply Now'",
+        "5. Upload resume and write cover letter",
+        "6. Submit application",
+        "7. Verify application appears in applications page"
+      ]
+    },
+    "application_management": {
+      "description": "Test application management for recruiters",
+      "steps": [
+        "1. Login as a recruiter",
+        "2. Go to /applications",
+        "3. View applications for posted jobs",
+        "4. Update application status",
+        "5. Download applicant resumes",
+        "6. Test filtering and search functionality"
+      ]
+    },
+    "admin_dashboard": {
+      "description": "Test admin dashboard functionality",
+      "steps": [
+        "1. Login as admin user",
+        "2. Go to /admin",
+        "3. View platform statistics",
+        "4. Manage users, jobs, and applications",
+        "5. Test admin-only features"
+      ]
+    }
+  }
+}
